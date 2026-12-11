@@ -46,12 +46,16 @@
   },
   "epilogue": {
     "file": "epilogue.mp4",
-    "duration": 28,
-    "size": 21624544,
-    "sha256": "e3a83e5462660581f4e58cab9fa4b87a1f8113e35a4f4c0db473de9bd4ed73f4",
+    "duration": 113,
+    "size": 122112779,
+    "sha256": "df0286e13d0ac841afb69da8c0a476fab3eec49832fd25bab22e5d8ccadc7389",
     "parts": [
       "video-parts/epilogue/000.bin",
-      "video-parts/epilogue/001.bin"
+      "video-parts/epilogue/001.bin",
+      "video-parts/epilogue/002.bin",
+      "video-parts/epilogue/003.bin",
+      "video-parts/epilogue/004.bin",
+      "video-parts/epilogue/005.bin"
     ]
   },
   "new-year": {
