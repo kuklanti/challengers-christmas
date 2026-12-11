@@ -1,0 +1,75 @@
+{
+  "part-1": {
+    "file": "part-1.mp4",
+    "duration": 105,
+    "size": 19169560,
+    "sha256": "cbe13c33ab16714cf75d5167583bbefa7e2d7d4ee7439b85d6035fb8df9e7a08",
+    "parts": [
+      "video-parts/part-1/000.bin"
+    ]
+  },
+  "part-2": {
+    "file": "part-2.mp4",
+    "duration": 154,
+    "size": 177763787,
+    "sha256": "b5f6c3184eda62326ea530729928b0848b10594e3cf2df013651fffecf6f3cf7",
+    "parts": [
+      "video-parts/part-2/000.bin",
+      "video-parts/part-2/001.bin",
+      "video-parts/part-2/002.bin",
+      "video-parts/part-2/003.bin",
+      "video-parts/part-2/004.bin",
+      "video-parts/part-2/005.bin",
+      "video-parts/part-2/006.bin",
+      "video-parts/part-2/007.bin",
+      "video-parts/part-2/008.bin"
+    ]
+  },
+  "part-3": {
+    "file": "part-3.mp4",
+    "duration": 293,
+    "size": 225699075,
+    "sha256": "f1afbc53c12d0388116774734f7a1a751b771b21a7be6e7d5c95fa643e869c3c",
+    "parts": [
+      "video-parts/part-3/000.bin",
+      "video-parts/part-3/001.bin",
+      "video-parts/part-3/002.bin",
+      "video-parts/part-3/003.bin",
+      "video-parts/part-3/004.bin",
+      "video-parts/part-3/005.bin",
+      "video-parts/part-3/006.bin",
+      "video-parts/part-3/007.bin",
+      "video-parts/part-3/008.bin",
+      "video-parts/part-3/009.bin",
+      "video-parts/part-3/010.bin"
+    ]
+  },
+  "epilogue": {
+    "file": "epilogue.mp4",
+    "duration": 28,
+    "size": 21624544,
+    "sha256": "e3a83e5462660581f4e58cab9fa4b87a1f8113e35a4f4c0db473de9bd4ed73f4",
+    "parts": [
+      "video-parts/epilogue/000.bin",
+      "video-parts/epilogue/001.bin"
+    ]
+  },
+  "new-year": {
+    "file": "new-year.mp4",
+    "duration": 175,
+    "size": 202445937,
+    "sha256": "0aeee8b0629ace695fd0556bec2d97a63ff160865af8fcb21a68c9e8096e2746",
+    "parts": [
+      "video-parts/new-year/000.bin",
+      "video-parts/new-year/001.bin",
+      "video-parts/new-year/002.bin",
+      "video-parts/new-year/003.bin",
+      "video-parts/new-year/004.bin",
+      "video-parts/new-year/005.bin",
+      "video-parts/new-year/006.bin",
+      "video-parts/new-year/007.bin",
+      "video-parts/new-year/008.bin",
+      "video-parts/new-year/009.bin"
+    ]
+  }
+}
